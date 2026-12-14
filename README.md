@@ -1,1 +1,1 @@
-# Devops-Skriptler
+# Devops-Skriptler- Mirmahammad bu repoya qosuldu
